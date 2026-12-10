@@ -133,3 +133,12 @@ services:
       - type: redirect
         source: "/today"
         destination: "/"
+      - type: redirect
+        source: "/data/article-media/mackinnon-injury/6a2d2bb5749c0ac22db330e406989a3c05c9ae78e952caa01bb19ffce0cb3f2e.svg"
+        destination: "/data/article-media/mackinnon-injury/c4cf40b30f41d012c10cc3be6594f4ddb6ea7a1d9a6df84a9f5e33a53fd8411e.svg"
+      - type: redirect
+        source: "/data/article-media/ovechkin-drought/a179b1b545cae982a17b580fa05e90ee933138a8f21a31041501ea48e1e36c95.svg"
+        destination: "/data/article-media/ovechkin-drought/393f54b61fdd6a0fd19b81f9f0302af09cb19ce505d1bb793a58886fad2e06b0.svg"
+      - type: redirect
+        source: "/data/article-media/twenty-game-surprises/28dc5326366e5950268a9b43d97ec2d36a5c5a44258c85282858e232f0e582ef.svg"
+        destination: "/data/article-media/twenty-game-surprises/c60e9cb4fb27bc8762f6f7f03ab745a08d0d8d73b1f9e7c507ac9e25094e8063.svg"
