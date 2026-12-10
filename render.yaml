@@ -1,0 +1,135 @@
+services:
+  - type: web
+    name: wrink-preview
+    runtime: static
+    autoDeployTrigger: "off"
+    buildCommand: mkdir -p public && tar -xzf public-launch.tar.gz -C public
+    staticPublishPath: ./public
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex
+    routes:
+      - type: redirect
+        source: "/evidence/aging-and-durability"
+        destination: "/reports/how-our-numbers-are-made#validation"
+      - type: redirect
+        source: "/evidence/contract-math"
+        destination: "/explainers/contract-math"
+      - type: redirect
+        source: "/evidence/coverage-and-missing-data"
+        destination: "/explainers/coverage-and-missing-data"
+      - type: redirect
+        source: "/evidence/empirical-bayes-shrinkage"
+        destination: "/explainers/empirical-bayes-shrinkage"
+      - type: redirect
+        source: "/evidence/expected-goals"
+        destination: "/explainers/expected-goals"
+      - type: redirect
+        source: "/evidence/finishing"
+        destination: "/explainers/finishing"
+      - type: redirect
+        source: "/evidence/goals-above-expected"
+        destination: "/explainers/goals-above-expected"
+      - type: redirect
+        source: "/evidence/goals-saved-above-expected"
+        destination: "/explainers/goals-saved-above-expected"
+      - type: redirect
+        source: "/evidence/model-tests"
+        destination: "/explainers/model-tests"
+      - type: redirect
+        source: "/evidence/penalties"
+        destination: "/explainers/penalties"
+      - type: redirect
+        source: "/evidence/player-value"
+        destination: "/explainers/player-value"
+      - type: redirect
+        source: "/evidence/process"
+        destination: "/explainers/process"
+      - type: redirect
+        source: "/evidence/process-and-persistence"
+        destination: "/explainers/process-and-persistence"
+      - type: redirect
+        source: "/evidence/special-teams-ranking"
+        destination: "/explainers/special-teams-ranking"
+      - type: redirect
+        source: "/evidence/tiers-not-ranks"
+        destination: "/explainers/tiers-not-ranks"
+      - type: redirect
+        source: "/evidence/uncertainty"
+        destination: "/explainers/uncertainty"
+      - type: redirect
+        source: "/evidence/wins-above-average"
+        destination: "/explainers/wins-above-average"
+      - type: redirect
+        source: "/evidence/wins-above-process"
+        destination: "/explainers/wins-above-process"
+      - type: redirect
+        source: "/evidence/wins-above-replacement"
+        destination: "/explainers/wins-above-replacement"
+      - type: redirect
+        source: "/explainers/aging-and-durability"
+        destination: "/reports/how-our-numbers-are-made#validation"
+      - type: redirect
+        source: "/explainers/how-this-is-built"
+        destination: "/reports/how-our-numbers-are-made"
+      - type: redirect
+        source: "/explainers/terms/aging-and-durability"
+        destination: "/reports/how-our-numbers-are-made#validation"
+      - type: redirect
+        source: "/explainers/terms/contract-math"
+        destination: "/explainers/contract-math"
+      - type: redirect
+        source: "/explainers/terms/coverage-and-missing-data"
+        destination: "/explainers/coverage-and-missing-data"
+      - type: redirect
+        source: "/explainers/terms/empirical-bayes-shrinkage"
+        destination: "/explainers/empirical-bayes-shrinkage"
+      - type: redirect
+        source: "/explainers/terms/expected-goals"
+        destination: "/explainers/expected-goals"
+      - type: redirect
+        source: "/explainers/terms/finishing"
+        destination: "/explainers/finishing"
+      - type: redirect
+        source: "/explainers/terms/goals-above-expected"
+        destination: "/explainers/goals-above-expected"
+      - type: redirect
+        source: "/explainers/terms/goals-saved-above-expected"
+        destination: "/explainers/goals-saved-above-expected"
+      - type: redirect
+        source: "/explainers/terms/model-tests"
+        destination: "/explainers/model-tests"
+      - type: redirect
+        source: "/explainers/terms/penalties"
+        destination: "/explainers/penalties"
+      - type: redirect
+        source: "/explainers/terms/player-value"
+        destination: "/explainers/player-value"
+      - type: redirect
+        source: "/explainers/terms/process"
+        destination: "/explainers/process"
+      - type: redirect
+        source: "/explainers/terms/process-and-persistence"
+        destination: "/explainers/process-and-persistence"
+      - type: redirect
+        source: "/explainers/terms/special-teams-ranking"
+        destination: "/explainers/special-teams-ranking"
+      - type: redirect
+        source: "/explainers/terms/tiers-not-ranks"
+        destination: "/explainers/tiers-not-ranks"
+      - type: redirect
+        source: "/explainers/terms/uncertainty"
+        destination: "/explainers/uncertainty"
+      - type: redirect
+        source: "/explainers/terms/wins-above-average"
+        destination: "/explainers/wins-above-average"
+      - type: redirect
+        source: "/explainers/terms/wins-above-process"
+        destination: "/explainers/wins-above-process"
+      - type: redirect
+        source: "/explainers/terms/wins-above-replacement"
+        destination: "/explainers/wins-above-replacement"
+      - type: redirect
+        source: "/today"
+        destination: "/"
