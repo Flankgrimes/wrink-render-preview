@@ -3,7 +3,7 @@ services:
     name: wrink-preview
     runtime: static
     autoDeployTrigger: "off"
-    buildCommand: "mkdir -p public && tar -xzf public-launch.tar.gz -C public && base64 --decode preview-rehearsal.tar.gz.b64 > /tmp/wrink-preview-rehearsal.tar.gz && tar -xzf /tmp/wrink-preview-rehearsal.tar.gz -C public"
+    buildCommand: mkdir -p public && tar -xzf public-launch.tar.gz -C public
     staticPublishPath: ./public
     headers:
       - path: /*
