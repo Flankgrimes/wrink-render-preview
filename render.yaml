@@ -3,7 +3,7 @@ services:
     name: wrink-production
     runtime: static
     autoDeployTrigger: "off"
-    buildCommand: echo 'fcd4ee726a062315d56d62b18248678673e904f8d0bc2e69497a291d548384dd  public-launch.tar.gz' | sha256sum -c - && mkdir -p public && tar -xzf public-launch.tar.gz -C public
+    buildCommand: echo '770a1e3985dc4c2d1b4a7ebbb7b73b4d2608b52c27bf3d0f6b5de14062d73bf0  public-launch.tar.gz' | sha256sum -c - && mkdir -p public && tar -xzf public-launch.tar.gz -C public
     staticPublishPath: ./public
     routes:
       - type: redirect
